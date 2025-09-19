@@ -1,0 +1,77 @@
+/* ---------- Responsive for Phones ---------- */
+@media (max-width: 768px) {
+  .container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+  }
+
+  .header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 10px;
+    border-bottom: 2px solid black;
+  }
+
+  .Search-Container {
+    width: 100%;
+    justify-content: center;
+  }
+
+  #Search-container {
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .Profile-Icon {
+    justify-content: center;
+    margin: 0;
+  }
+
+  .IntroForUser {
+    justify-content: center;
+  }
+
+  .Buttons {
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .sidebar {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    border-top: 2px solid black;
+    padding: 10px 0;
+  }
+
+  .Dashboard-content {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .Dashboard-content a {
+    flex-direction: column;
+    align-items: center;
+    font-size: 12px;
+  }
+
+  .content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+  }
+
+  .Projects-Container {
+    grid-template-columns: 1fr;
+  }
+
+  .Announcement-Container,
+  .Motivational-quotes {
+    width: 100%;
+  }
+}
